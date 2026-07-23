@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --color-ink: #0f1c17;
+  --color-forest: #1b4332;
+  --color-leaf: #2d6a4f;
+  --color-mint: #40916c;
+  --color-sage: #74c69d;
+  --color-fog: #d8f3dc;
+  --color-paper: #f4faf6;
+  --color-warn: #b45309;
+  --color-danger: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(116, 198, 157, 0.28), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(45, 106, 79, 0.12), transparent 50%),
+    linear-gradient(180deg, #f7fcf8 0%, #eef6f1 100%);
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
